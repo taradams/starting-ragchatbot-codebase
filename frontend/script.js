@@ -125,7 +125,9 @@ function addMessage(content, type, sources = null, isWelcome = false) {
         html += `
             <details class="sources-collapsible">
                 <summary class="sources-header">Sources</summary>
-                <div class="sources-content">${sources.join(', ')}</div>
+                <ul class="sources-content">
+                    ${[...new Set(sources)].map(s => `<li class="source-item">${escapeHtml(s)}</li>`).join('')}
+                </ul>
             </details>
         `;
     }

@@ -221,8 +221,8 @@ header h1 {
 /* Collapsible Sources */
 .sources-collapsible {
     margin-top: 0.5rem;
-    font-size: 0.75rem;
-    color: var(--text-secondary);
+    font-size: 0.875rem;
+    color: #cbd5e1;
 }
 
 .sources-collapsible summary {
@@ -241,8 +241,22 @@ header h1 {
 }
 
 .sources-content {
+    list-style: none;
+    margin: 0;
     padding: 0 0.5rem 0.25rem 1.5rem;
-    color: var(--text-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+
+.source-item {
+    padding: 0.375rem 0.75rem;
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--primary-color);
+    border-radius: 6px;
+    color: var(--text-primary);
+    line-height: 1.4;
 }
 
 /* Markdown formatting styles */
